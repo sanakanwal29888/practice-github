@@ -1,0 +1,206 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Sana Kanwal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f2f5;
+            color: #1e2a3a;
+            line-height: 1.6;
+        }
+
+        /* === Full page CSS Grid Layout === */
+        .container {
+            display: grid;
+            grid-template-columns: 300px 1fr;  /* Left: 300px, Right: remaining space */
+            min-height: 100vh;
+        }
+
+        /* === Left Sidebar === */
+        .sidebar {
+            background: linear-gradient(145deg, #2c3e66, #1a2a44);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            background: #ffb347;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            font-weight: bold;
+            color: #2c3e66;
+            background: #ffdd99;
+        }
+
+        .sidebar h1 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .sidebar p {
+            opacity: 0.9;
+            margin-bottom: 30px;
+        }
+
+        .sidebar .info {
+            margin: 30px 0;
+        }
+
+        .sidebar .info p {
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        /* === Right Main Content === */
+        .main-content {
+            background: white;
+            padding: 40px 30px;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            border-left: 5px solid #ffb347;
+            padding-left: 15px;
+            color: #2c3e66;
+        }
+
+        /* Projects cards grid layout */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: #f9f9ff;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 5px 12px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border: 1px solid #eef2f7;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 20px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #ff8c42;
+            margin-bottom: 12px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            background: #ff8c42;
+            color: white;
+            padding: 8px 18px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .btn:hover {
+            background: #e07c2c;
+        }
+
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #7f8c8d;
+        }
+
+        /* Mobile responsive */
+        @media (max-width: 750px) {
+            .container {
+                grid-template-columns: 1fr;  /* Single column */
+            }
+            .sidebar {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+        <div class="profile-img">👩‍💻</div>
+        <h1>Sana Kanwal</h1>
+        <p>Front-end Learner | Creative Coder</p>
+        <div class="info">
+            <p>📍 Karachi, Pakistan</p>
+            <p>📧 sana@example.com</p>
+            <p>🌐 github.com/sanakanwal</p>
+        </div>
+        <div class="social">
+            <p>💻 LinkedIn | 🐦 Twitter</p>
+        </div>
+    </aside>
+
+    <!-- Right Main Content -->
+    <main class="main-content">
+        <section class="section">
+            <h2>🌟 About Me</h2>
+            <p>I'm Sana Kanwal, learning web development. I love building beautiful and useful websites. This is my first layout-based portfolio. I'm learning new things every day — CSS Grid, Flexbox, and JavaScript.</p>
+        </section>
+
+        <section class="section">
+            <h2>📁 My Projects</h2>
+            <div class="project-grid">
+                <div class="card">
+                    <h3>✅ To-Do List</h3>
+                    <p>An interactive to-do list where you can add and remove tasks.</p>
+                    <a href="#" class="btn">View</a>
+                </div>
+                <div class="card">
+                    <h3>🌤️ Weather App</h3>
+                    <p>A weather app using API (coming soon).</p>
+                    <a href="#" class="btn">View</a>
+                </div>
+                <div class="card">
+                    <h3>🎨 Color Palette</h3>
+                    <p>A small website that generates random colors.</p>
+                    <a href="#" class="btn">View</a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 Sana Kanwal | Built with ❤️ | Version 2.0 (with Layout)</p>
+        </footer>
+    </main>
+</div>
+
+</body>
+</html>
